@@ -1,0 +1,23 @@
+{
+  "name": "openclaw-humanagotchi",
+  "version": "0.1.0",
+  "description": "Human Tamagotchi for OpenClaw — strict accountability plugin concept",
+  "type": "module",
+  "private": false,
+  "scripts": {
+    "build": "echo 'build not implemented yet'",
+    "dev": "echo 'dev loop not implemented yet'",
+    "lint": "echo 'lint not implemented yet'",
+    "test": "echo 'tests not implemented yet'"
+  },
+  "keywords": [
+    "openclaw",
+    "accountability",
+    "habits",
+    "gamification",
+    "self-regulation",
+    "tamagotchi"
+  ],
+  "author": "Bullwinkle + Rocky",
+  "license": "MIT"
+}
